@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>立全工程行 - 專業鑽孔切割工程</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet" />
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/feather-icons/dist/feather.min.js"></script>
+    <style>
+      .hero-gradient {
+        background: linear-gradient(135deg, rgba(30, 58, 138, 0.9) 0%, rgba(30, 64, 175, 0.8) 100%);
+      }
+      .project-overlay {
+        background: linear-gradient(to top, rgba(0, 0, 0, 0.7) 0%, rgba(0, 0, 0, 0) 100%);
+      }
+      .service-card:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+      }
+    </style>
+  </head>
+  <body class="font-sans bg-gray-50">
+    <div id="app">
+      <nav class="fixed w-full z-50 bg-white/90 backdrop-blur-md shadow-sm">
+        <div class="container mx-auto px-6 py-4 flex justify-between items-center">
+          <a href="#" class="text-2xl font-bold text-blue-800 flex items-center">
+            <img src="./assets/logo.png" alt="Logo" class="w-10 h-10 rounded-full mr-3"/>
+            立全工程行
+          </a>
+          <div class="hidden lg:flex space-x-8">
+            <a href="#services" class="text-gray-700 hover:text-blue-600 font-medium">服務項目</a>
+            <a href="#projects" class="text-gray-700 hover:text-blue-600 font-medium">工程案例</a>
+            <a href="#about" class="text-gray-700 hover:text-blue-600 font-medium">關於我們</a>
+            <a href="#contact" class="text-gray-700 hover:text-blue-600 font-medium">聯絡我們</a>
+          </div>
+          <button class="lg:hidden text-gray-700 focus:outline-none" aria-label="Menu">
+            <i data-feather="menu" class="w-6 h-6"></i>
+          </button>
+        </div>
+      </nav>
+
+      <section class="relative bg-gray-100 pt-32 pb-20 text-center">
+        <div class="container mx-auto px-6" data-aos="fade-up">
+          <h1 class="text-4xl md:text-5xl font-bold text-gray-800 mb-6">專業鑽孔切割工程</h1>
+          <p class="text-lg text-gray-600 mb-8">提供高品質、高效率的專業服務，滿足各類工程需求。</p>
+          <a href="#contact" class="px-8 py-3 bg-blue-600 hover:bg-blue-700 text-white rounded-lg shadow-lg transition">立即聯絡我們</a>
+        </div>
+      </section>
+
+      <section id="services" class="py-20 bg-white">
+        <div class="container mx-auto px-6 text-center">
+          <h2 class="text-3xl font-bold text-gray-800 mb-12" data-aos="fade-up">服務項目</h2>
+          <div class="grid md:grid-cols-3 gap-12">
+            <div class="p-6 bg-gray-50 rounded-xl shadow hover:shadow-lg transition" data-aos="fade-up">
+              <i data-feather="tool" class="w-12 h-12 text-blue-600 mx-auto mb-4"></i>
+              <h3 class="text-xl font-semibold mb-2">專業鑽孔</h3>
+              <p class="text-gray-600">精準施工，適用於各類建築需求。</p>
+            </div>
+            <div class="p-6 bg-gray-50 rounded-xl shadow hover:shadow-lg transition" data-aos="fade-up" data-aos-delay="100">
+              <i data-feather="scissors" class="w-12 h-12 text-blue-600 mx-auto mb-4"></i>
+              <h3 class="text-xl font-semibold mb-2">切割工程</h3>
+              <p class="text-gray-600">提供牆面、地板等多樣化切割方案。</p>
+            </div>
+            <div class="p-6 bg-gray-50 rounded-xl shadow hover:shadow-lg transition" data-aos="fade-up" data-aos-delay="200">
+              <i data-feather="shield" class="w-12 h-12 text-blue-600 mx-auto mb-4"></i>
+              <h3 class="text-xl font-semibold mb-2">安全施工</h3>
+              <p class="text-gray-600">嚴格遵守安全規範，保障工程品質。</p>
+            </div>
+          </div>
+        </div>
+      </section>
+<section id="projects" class="py-20 bg-gray-50">
+  <div class="container mx-auto px-6 text-center">
+    <h2 class="text-3xl font-bold text-gray-800 mb-12" data-aos="fade-up">工程案例</h2>
+    <div class="grid md:grid-cols-2 gap-8 max-w-5xl mx-auto">
+      <div class="bg-white rounded-xl shadow hover:shadow-lg transition" data-aos="fade-up">
+        <img src="./assets/project1.jpg" alt="Project 1" class="rounded-t-xl"/>
+        <div class="p-6">
+          <h3 class="text-xl font-semibold mb-2">案例一</h3>
+          <p class="text-gray-600">牆面切割</p>
+        </div>
+      </div>
+      <div class="bg-white rounded-xl shadow hover:shadow-lg transition" data-aos="fade-up" data-aos-delay="100">
+        <img src="./assets/project2.jpg" alt="Project 2" class="rounded-t-xl"/>
+        <div class="p-6">
+          <h3 class="text-xl font-semibold mb-2">案例二</h3>
+          <p class="text-gray-600">鑽孔工程</p>
+        </div>
+      </div>
+      <div class="bg-white rounded-xl shadow hover:shadow-lg transition" data-aos="fade-up" data-aos-delay="200">
+        <img src="./assets/project3.jpg" alt="Project 3" class="rounded-t-xl"/>
+        <div class="p-6">
+          <h3 class="text-xl font-semibold mb-2">案例三</h3>
+          <p class="text-gray-600">道路切割</p>
+        </div>
+      </div>
+      <div class="bg-white rounded-xl shadow hover:shadow-lg transition" data-aos="fade-up" data-aos-delay="300">
+        <img src="./assets/project4.jpg" alt="Project 4" class="rounded-t-xl"/>
+        <div class="p-6">
+          <h3 class="text-xl font-semibold mb-2">案例四</h3>
+          <p class="text-gray-600">鏈鋸切割</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+      <section id="about" class="py-20 bg-white">
+        <div class="container mx-auto px-6 text-center">
+          <h2 class="text-3xl font-bold text-gray-800 mb-12" data-aos="fade-up">關於我們</h2>
+          <p class="text-lg text-gray-600 max-w-3xl mx-auto" data-aos="fade-up" data-aos-delay="100">立全工程行專注於專業的鑽孔切割施工，秉持誠信、專業與安全的理念，為客戶提供最優質的工程服務。</p>
+        </div>
+      </section>
+
+<section id="contact" class="py-20 bg-gray-50">
+  <div class="container mx-auto px-6 text-center">
+    <h2 class="text-3xl font-bold text-gray-800 mb-12" data-aos="fade-up">聯絡我們</h2>
+    <div class="grid md:grid-cols-2 gap-12 max-w-4xl mx-auto" data-aos="fade-up" data-aos-delay="100">
+      <!-- 桃園 -->
+      <div class="p-6 bg-white rounded-xl shadow hover:shadow-lg transition text-left">
+        <h3 class="text-xl font-semibold mb-4 text-blue-700">桃園</h3>
+        <p class="mb-2"><span class="font-bold">電話：</span>03-3292631</p>
+        <p><span class="font-bold">地址：</span>桃園市龜山區幸美七街77號1F</p>
+      </div>
+      <!-- 台南 -->
+      <div class="p-6 bg-white rounded-xl shadow hover:shadow-lg transition text-left">
+        <h3 class="text-xl font-semibold mb-4 text-blue-700">台南</h3>
+        <p class="mb-2"><span class="font-bold">電話：</span>06-2573627</p>
+        <p><span class="font-bold">地址：</span>台南市佳里區麻興路二段256巷156號</p>
+      </div>
+    </div>
+
+    <!-- QR Code -->
+    <div class="mt-12" data-aos="fade-up" data-aos-delay="200">
+      <p class="mb-4 text-lg font-medium text-gray-700">加入我們的 LINE</p>
+      <img src="./assets/line-qr.jpg" alt="LINE QR Code" class="mx-auto w-48 h-48 shadow-lg rounded-lg"/>
+    </div>
+  </div>
+</section>
+
+
+      <footer class="bg-blue-600 text-white py-8">
+        <div class="container mx-auto px-6 text-center">
+          <p>© 2025 立全工程行. 保留所有權利。</p>
+        </div>
+      </footer>
+    </div>
+
+    <a href="#" class="fixed bottom-6 right-6 bg-blue-600 hover:bg-blue-700 text-white w-12 h-12 rounded-full flex items-center justify-center shadow-lg transition opacity-0 invisible" id="back-to-top">↑</a>
+
+    <script>
+      AOS.init({ duration: 800, easing: "ease-in-out", once: true });
+      document.addEventListener("DOMContentLoaded", function () {
+        if (typeof feather !== "undefined") feather.replace();
+      });
+      window.addEventListener("scroll", function () {
+        var backToTop = document.getElementById("back-to-top");
+        if (window.pageYOffset > 300) {
+          backToTop.classList.remove("opacity-0", "invisible");
+          backToTop.classList.add("opacity-100", "visible");
+        } else {
+          backToTop.classList.remove("opacity-100", "visible");
+          backToTop.classList.add("opacity-0", "invisible");
+        }
+      });
+      document.querySelectorAll('a[href^="#"]').forEach((anchor) => {
+        anchor.addEventListener("click", function (e) {
+          e.preventDefault();
+          document.querySelector(this.getAttribute("href")).scrollIntoView({ behavior: "smooth" });
+        });
+      });
+      console.log("網站已載入");
+    </script>
+  </body>
+</html>
